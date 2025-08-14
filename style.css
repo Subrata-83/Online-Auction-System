@@ -1,0 +1,101 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color:#589956;
+      color: white;
+      box-shadow: 0 5px 15px var(--shadow-color);
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .header h1 {
+      font-size: 2em;
+    }
+
+    .header p {
+      color: #dcdcdc;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: white;
+    }
+
+    .categories {
+      font-style: italic;
+      color: #cde0ff;
+    }
+
+    .form-section {
+      background-color: white;
+      color: black;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: auto;
+    }
+
+    .form-section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-section input[type="text"],
+    .form-section input[type="email"],
+    .form-section input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .form-section input[type="submit"],
+    .form-section input[type="button"] {
+      width: 100%;
+      padding: 10px;
+      background-color: #2f52e0;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    .form-section a {
+      text-decoration: none;
+      color: #2f52e0;
+      font-size: 0.9em;
+      display: block;
+      text-align: right;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .remember input {
+      margin-right: 10px;
+    }
+
+    .form-footer {
+      text-align: left;
+      margin-top: 10px;
+      color: #09f009;
+    }
+    .register-link {
+        color: #505876;
+        text-align: left;
+        margin-top: 10px;
+    }
